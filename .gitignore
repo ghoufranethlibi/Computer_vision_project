@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Données, poids de modèles et sorties : jamais dans Git
+data/*
+!data/.gitkeep
+!data/README.md
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.h5
+*.weights
+*.zip
+
+# Secrets et éditeurs
+.env
+.vscode/
+.idea/
+.DS_Store

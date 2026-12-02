@@ -1,0 +1,15 @@
+# Les versions sont figées pour que toute l'équipe ait le même environnement.
+# Pour ajouter une dépendance : l'ajouter ici, `docker compose build`, puis commit + prévenir l'équipe.
+# torch / torchvision (CPU) sont installés dans le Dockerfile.
+
+numpy
+pillow
+pandas
+matplotlib
+scikit-learn
+pytest
+jupyterlab
+streamlit~=1.68.0
+ultralytics~=8.4.225     # YOLO (modules 1, 2, 4) ; installe aussi OpenCV
+mediapipe                # Face Mesh / Face Landmarker (module 5)
+easyocr~=1.7.2           # OCR (module 4)

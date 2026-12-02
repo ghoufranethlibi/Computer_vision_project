@@ -1,0 +1,12 @@
+.git
+.github
+**/__pycache__
+**/.ipynb_checkpoints
+data/*
+models/*
+outputs/*
+.env
+*.pt
+*.pth
+*.onnx
+*.h5
